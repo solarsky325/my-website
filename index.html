@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Services</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffdd59;
+    }
+
+    /* Sections */
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    /* Gradient Backgrounds */
+    #home {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    #about {
+      background: linear-gradient(135deg, #f6d365, #fda085);
+      color: #333;
+    }
+
+    #contact {
+      background: linear-gradient(135deg, #43e97b, #38f9d7);
+      color: #333;
+    }
+
+    /* Headings */
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      max-width: 600px;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: white;
+      background: #ff7e5f;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #feb47b;
+    }
+
+    /* Contact Links */
+    .contact-links a {
+      display: inline-block;
+      margin: 0.5rem 1rem;
+      font-weight: 600;
+      color: #fff;
+      background: #333;
+      padding: 0.6rem 1rem;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contact-links a:hover {
+      background: #555;
+    }
+
+    /* Responsive */
+    @media(max-width:768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.6rem;
+      }
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo"><a href="#home">MyWebsite</a></div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Hi, I'm Blessing Oppong</h1>
+    <p>I am a professional Copywriter and Digital Image Editor. I help businesses and individuals create engaging content, edit visuals, and bring ideas to life.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>With a few years of experience in copywriting as a student, content creation, and digital editing, I have worked with multiple clients to deliver high-quality work. My expertise includes website copy, marketing materials, and creative digital design.</p>
+    <p>Some of my accomplishments:</p>
+    <ul style="list-style:none; padding:0; font-size:1.1rem;">
+      <li>• Successfully completed 30+ copywriting projects</li>
+      <li>• Edited over 90 digital images for clients</li>
+      <li>• Featured in freelance platforms for quality work</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out to me via email, WhatsApp, or phone.</p>
+    <div class="contact-links">
+      <a href="mailto:blessingoppong325@gmail.com">Gmail</a>
+      <a href="https://wa.me/0549490186" target="_blank">WhatsApp</a>
+      <a href="tel:+233549490186">Phone</a>
+    </div>
+  </section>
+
+</body>
+</html>
